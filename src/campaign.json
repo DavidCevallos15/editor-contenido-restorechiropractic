@@ -1,0 +1,1775 @@
+{
+  "templates": {
+    "Portada": "<div class=\"restore-art\" data-theme=\"{{ theme }}\" data-custom=\"{{ custom }}\" style=\"width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--art-surface, #FAF9F6); font-family: var(--font-sans, Outfit, sans-serif); color: var(--art-title, #152B1F)\">\n<sc-if value=\"{{ hasSeason }}\"><img src=\"{{ seasonal }}\" alt=\"\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none\"></sc-if>\n<sc-if value=\"{{ hasBg }}\" hint-placeholder-val=\"{{ false }}\"><img src=\"{{ bg }}\" alt=\"\" style=\"position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; object-fit: cover\"></sc-if>\n<div class=\"art-panel\" style=\"position: absolute; left: 40px; top: 40px; width: 1000px; height: 1270px; box-sizing: border-box; padding: 40px; border-radius: 32px; display: flex; flex-direction: column; gap: 40px\">\n<div style=\"display: flex; justify-content: space-between; align-items: center\"><img src=\"{{ logo }}\" alt=\"Restore Chiropractic\" class=\"art-logo\" style=\"height: 96px; width: 126px; display: block; object-fit: contain\"><span style=\"font-size: 30px; font-weight: 700; letter-spacing: 0.08em; color: var(--art-accent, #84612C)\">{{ counter }}</span></div>\n<div style=\"height: 450px; flex-shrink: 0; border: 3px solid var(--art-outline, #152B1F); border-radius: 36px; overflow: hidden; background: var(--surface-tint, #EDF1EE)\"><img src=\"{{ photo }}\" alt=\"{{ photoAlt }}\" style=\"width: 100%; height: 100%; object-fit: cover; object-position: {{ photoPos }}; display: block\"></div>\n<div style=\"display: flex; flex-direction: column; gap: 20px\">\n<div style=\"display: flex; align-items: center; gap: 20px\"><span style=\"width: 56px; height: 3px; background: var(--brand-gold, #B08340)\"></span><span style=\"font-size: 24px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--art-accent, #84612C)\">{{ eyebrow }}</span></div>\n<h1 style=\"margin: 0; font-size: 80px; font-weight: 700; line-height: 0.98; letter-spacing: -0.045em; color: var(--art-title, #152B1F)\">{{ headline }}</h1>\n<p style=\"margin: 0; font-size: 40px; line-height: 1.35; color: var(--art-copy, #526057)\">{{ sub }}</p>\n</div>\n<div style=\"margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding-top: 28px; border-top: 2px solid var(--art-rule, #DDE2DE); font-size: 26px; color: var(--art-copy, #526057)\"><span>{{ tema }}</span><span style=\"font-weight: 600; color: var(--art-title, #152B1F)\">{{ swipe }}</span></div>\n</div>\n</div>",
+    "Consejo": "<div class=\"restore-art\" data-theme=\"{{ theme }}\" data-custom=\"{{ custom }}\" style=\"width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--art-surface, #FAF9F6); font-family: var(--font-sans, Outfit, sans-serif); color: var(--art-title, #152B1F)\">\n<sc-if value=\"{{ hasSeason }}\"><img src=\"{{ seasonal }}\" alt=\"\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none\"></sc-if>\n<sc-if value=\"{{ hasBg }}\" hint-placeholder-val=\"{{ false }}\"><img src=\"{{ bg }}\" alt=\"\" style=\"position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; object-fit: cover\"></sc-if>\n<div class=\"art-panel\" style=\"position: absolute; left: 40px; top: 40px; width: 1000px; height: 1270px; box-sizing: border-box; padding: 40px; border-radius: 32px; display: flex; flex-direction: column; gap: 40px\">\n<div style=\"display: flex; justify-content: space-between; align-items: center\"><img src=\"{{ logo }}\" alt=\"Restore Chiropractic\" class=\"art-logo\" style=\"height: 96px; width: 126px; display: block; object-fit: contain\"><span style=\"font-size: 30px; font-weight: 700; letter-spacing: 0.08em; color: var(--art-accent, #84612C)\">{{ counter }}</span></div>\n<div style=\"height: 430px; flex-shrink: 0; box-sizing: border-box; border: 3px solid var(--art-outline, #152B1F); border-radius: 36px; overflow: hidden; background: var(--surface-tint, #EDF1EE); display: flex; align-items: center; justify-content: center; position: relative\">\n<sc-if value=\"{{ hasPhoto }}\" hint-placeholder-val=\"{{ false }}\"><img src=\"{{ photo }}\" alt=\"{{ photoAlt }}\" style=\"position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{ photoPos }}\"></sc-if>\n<sc-if value=\"{{ hasIcon }}\" hint-placeholder-val=\"{{ true }}\"><img src=\"{{ icon }}\" alt=\"\" style=\"width: 240px; height: 240px; display: block\"></sc-if>\n<sc-if value=\"{{ hasPlaceholder }}\"><span style=\"padding: 24px; text-align: center; font-size: 24px; font-weight: 700; letter-spacing: 0.18em; color: var(--text-secondary, #526057)\">{{ placeholder }}</span></sc-if>\n<span style=\"position: absolute; top: 32px; right: 32px; width: 14px; height: 14px; border-radius: 7px; background: var(--brand-gold, #B08340)\"></span>\n</div>\n<div style=\"display: flex; flex-direction: column; gap: 24px\">\n<h1 style=\"margin: 0; font-size: 96px; font-weight: 700; line-height: 0.98; letter-spacing: -0.045em; color: var(--art-title, #152B1F)\">{{ headline }}</h1>\n<p style=\"margin: 0; font-size: 38px; line-height: 1.4; color: var(--art-copy, #526057)\">{{ body }}</p>\n</div>\n<div style=\"margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding-top: 28px; border-top: 2px solid var(--art-rule, #DDE2DE); font-size: 26px; color: var(--art-copy, #526057)\"><span>{{ tema }}</span><span style=\"font-weight: 600; color: var(--art-title, #152B1F)\">{{ swipe }}</span></div>\n</div>\n</div>",
+    "Cierre": "<div class=\"restore-art\" data-theme=\"{{ theme }}\" data-custom=\"{{ custom }}\" style=\"width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--art-surface, #FAF9F6); font-family: var(--font-sans, Outfit, sans-serif); color: var(--art-title, #152B1F)\">\n<sc-if value=\"{{ hasSeason }}\"><img src=\"{{ seasonal }}\" alt=\"\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none\"></sc-if>\n<sc-if value=\"{{ hasBg }}\" hint-placeholder-val=\"{{ false }}\"><img src=\"{{ bg }}\" alt=\"\" style=\"position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; object-fit: cover\"></sc-if>\n<div class=\"art-panel\" style=\"position: absolute; left: 40px; top: 40px; width: 1000px; height: 1270px; box-sizing: border-box; padding: 40px; border-radius: 32px; display: flex; flex-direction: column; gap: 40px\">\n<div style=\"display: flex; justify-content: space-between; align-items: center\"><img src=\"{{ logo }}\" alt=\"Restore Chiropractic\" class=\"art-logo\" style=\"height: 96px; width: 126px; display: block; object-fit: contain\"><span style=\"font-size: 30px; font-weight: 700; letter-spacing: 0.08em; color: var(--art-accent, #84612C)\">{{ counter }}</span></div>\n<div style=\"height: 440px; flex-shrink: 0; border: 3px solid var(--art-outline, #152B1F); border-radius: 36px; overflow: hidden; background: var(--surface-tint, #EDF1EE); position: relative\">\n<img src=\"{{ photo }}\" alt=\"{{ photoAlt }}\" style=\"width: 100%; height: 100%; object-fit: cover; object-position: {{ photoPos }}; display: block\">\n<sc-if value=\"{{ showTag }}\" hint-placeholder-val=\"{{ true }}\"><div style=\"position: absolute; left: 28px; bottom: 28px; padding: 18px 26px; border-radius: 20px; background: var(--brand-white, #FFFFFF); display: flex; flex-direction: column; gap: 4px\"><span style=\"font-size: 30px; font-weight: 700; letter-spacing: -0.02em; color: var(--brand-evergreen, #152B1F)\">{{ person }}</span><span style=\"font-size: 22px; color: var(--text-secondary, #526057)\">{{ role }}</span></div></sc-if>\n</div>\n<div style=\"display: flex; flex-direction: column; align-items: flex-start; gap: 20px\">\n<h1 style=\"margin: 0; font-size: 104px; font-weight: 700; line-height: 0.98; letter-spacing: -0.045em; color: var(--art-title, #152B1F)\">{{ headline }}</h1>\n<p style=\"margin: 0; font-size: 40px; line-height: 1.35; color: var(--art-copy, #526057)\">{{ sub }}</p>\n<sc-if value=\"{{ hasButton }}\"><span style=\"display: inline-flex; padding: 24px 40px; border-radius: 999px; background: var(--art-pill, #152B1F); color: var(--art-pill-text, #FFFFFF); font-size: 34px; font-weight: 600\">{{ button }}</span></sc-if>\n</div>\n<div style=\"margin-top: auto; padding-top: 24px; border-top: 2px solid var(--art-rule, #DDE2DE); font-size: 22px; line-height: 1.4; color: var(--art-copy, #526057)\">{{ aviso }}</div>\n</div>\n</div>",
+    "Foto": "<div class=\"restore-art\" data-theme=\"{{ theme }}\" data-custom=\"{{ custom }}\" style=\"width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--art-surface, #FAF9F6); font-family: var(--font-sans, Outfit, sans-serif); color: var(--art-title, #152B1F)\">\n<sc-if value=\"{{ hasSeason }}\"><img src=\"{{ seasonal }}\" alt=\"\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none\"></sc-if>\n<sc-if value=\"{{ hasBg }}\" hint-placeholder-val=\"{{ false }}\"><img src=\"{{ bg }}\" alt=\"\" style=\"position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; object-fit: cover\"></sc-if>\n<div class=\"art-panel\" style=\"position: absolute; left: 40px; top: 40px; width: 1000px; height: 1270px; box-sizing: border-box; padding: 40px; border-radius: 32px; display: flex; flex-direction: column; gap: 40px\">\n<div style=\"display: flex; align-items: center\"><img src=\"{{ logo }}\" alt=\"Restore Chiropractic\" class=\"art-logo\" style=\"height: 96px; width: 126px; display: block; object-fit: contain\"></div>\n<div style=\"height: 480px; flex-shrink: 0; border: 3px solid var(--art-outline, #152B1F); border-radius: 36px; overflow: hidden; background: var(--surface-tint, #EDF1EE)\"><img src=\"{{ photo }}\" alt=\"{{ photoAlt }}\" style=\"width: 100%; height: 100%; object-fit: cover; object-position: {{ photoPos }}; display: block\"></div>\n<div style=\"display: flex; flex-direction: column; gap: 20px\">\n<div style=\"display: flex; align-items: center; gap: 20px\"><span style=\"width: 56px; height: 3px; background: var(--brand-gold, #B08340)\"></span><span style=\"font-size: 24px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--art-accent, #84612C)\">{{ eyebrow }}</span></div>\n<h1 style=\"margin: 0; font-size: 80px; font-weight: 700; line-height: 0.98; letter-spacing: -0.045em; color: var(--art-title, #152B1F)\">{{ headline }}</h1>\n<p style=\"margin: 0; font-size: 40px; line-height: 1.35; color: var(--art-copy, #526057)\">{{ sub }}</p>\n<sc-if value=\"{{ hasDetail }}\" hint-placeholder-val=\"{{ true }}\"><p style=\"margin: 0; font-size: 22px; line-height: 1.4; color: var(--art-copy, #526057)\">{{ detail }}</p></sc-if>\n</div>\n<div style=\"margin-top: auto; display: flex; justify-content: space-between; align-items: center; padding-top: 28px; border-top: 2px solid var(--art-rule, #DDE2DE); font-size: 26px; color: var(--art-copy, #526057)\"><span>{{ tema }}</span><span style=\"font-weight: 600; color: var(--art-title, #152B1F)\">{{ cta }}</span></div>\n</div>\n</div>",
+    "Frase": "<div class=\"restore-art\" data-theme=\"{{ theme }}\" data-custom=\"{{ custom }}\" style=\"width: 1080px; height: 1350px; position: relative; overflow: hidden; background: var(--art-surface, #FAF9F6); font-family: var(--font-sans, Outfit, sans-serif); color: var(--art-title, #152B1F)\">\n<sc-if value=\"{{ hasSeason }}\"><img src=\"{{ seasonal }}\" alt=\"\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none\"></sc-if>\n<sc-if value=\"{{ hasBg }}\" hint-placeholder-val=\"{{ false }}\"><img src=\"{{ bg }}\" alt=\"\" style=\"position: absolute; left: 0; top: 0; width: 1080px; height: 1350px; object-fit: cover\"></sc-if>\n<div class=\"art-panel\" style=\"position: absolute; left: 40px; top: 40px; width: 1000px; height: 1270px; box-sizing: border-box; padding: 40px; border-radius: 32px; display: flex; flex-direction: column; gap: 40px\">\n<div style=\"display: flex; justify-content: center\"><img src=\"{{ logo }}\" alt=\"Restore Chiropractic\" class=\"art-logo\" style=\"height: 180px; width: 236px; display: block; object-fit: contain\"></div>\n<div style=\"margin-top: auto; display: flex; flex-direction: column; gap: 36px\">\n<img src=\"{{ star }}\" alt=\"\" style=\"width: 80px; height: 80px; display: block\">\n<h1 style=\"margin: 0; font-size: 100px; font-weight: 700; line-height: 1.04; letter-spacing: -0.04em; color: var(--art-title, #152B1F); white-space: pre-line\">{{ quote }}</h1>\n<p style=\"margin: 0; font-size: 40px; font-weight: 600; line-height: 1.35; color: var(--art-accent, #84612C)\">{{ closing }}</p>\n</div>\n<div style=\"margin-top: auto; padding-top: 28px; border-top: 2px solid var(--art-rule, #DDE2DE); font-size: 26px; color: var(--art-copy, #526057)\">{{ tema }}</div>\n</div>\n</div>",
+    "Story": "<div class=\"restore-art\" data-theme=\"{{ theme }}\" data-custom=\"{{ custom }}\" style=\"width: 1080px; height: 1920px; position: relative; overflow: hidden; background: var(--art-surface, #FAF9F6); font-family: var(--font-sans, Outfit, sans-serif); color: var(--art-title, #152B1F)\">\n<sc-if value=\"{{ hasSeason }}\"><img src=\"{{ seasonal }}\" alt=\"\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none\"></sc-if>\n<sc-if value=\"{{ hasBg }}\" hint-placeholder-val=\"{{ false }}\"><img src=\"{{ bg }}\" alt=\"\" style=\"position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover\"></sc-if>\n<div class=\"art-panel\" style=\"position: absolute; left: 40px; top: 40px; width: 1000px; height: 1840px; box-sizing: border-box; padding: 200px 56px; border-radius: 32px; display: flex; flex-direction: column; gap: 28px\">\n<div style=\"display: flex; justify-content: center\"><img src=\"{{ logo }}\" alt=\"Restore Chiropractic\" class=\"art-logo\" style=\"height: 180px; width: 236px; display: block; object-fit: contain\"></div>\n<div style=\"margin-top: auto; display: flex; flex-direction: column; gap: 28px\">\n<div style=\"display: flex; align-items: center; gap: 20px\"><span style=\"width: 56px; height: 3px; background: var(--brand-gold, #B08340)\"></span><span style=\"font-size: 24px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--art-accent, #84612C)\">{{ eyebrow }}</span></div>\n<h1 style=\"margin: 0; font-size: 96px; font-weight: 700; line-height: 0.98; letter-spacing: -0.045em; color: var(--art-title, #152B1F)\">{{ question }}</h1>\n<sc-if value=\"{{ showBox }}\" hint-placeholder-val=\"{{ true }}\"><div style=\"height: 320px; box-sizing: border-box; border-radius: 36px; background: var(--brand-white, #FFFFFF); border: 2px solid var(--border-subtle, #DDE2DE); display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 700; color: var(--text-secondary, #526057)\">{{ answer }}</div></sc-if>\n<sc-if value=\"{{ showPoll }}\" hint-placeholder-val=\"{{ false }}\"><div style=\"display: flex; flex-direction: column; gap: 20px\"><div style=\"padding: 32px 40px; border-radius: 999px; background: var(--brand-white, #FFFFFF); border: 3px solid var(--art-outline, #152B1F); text-align: center; font-size: 30px; font-weight: 700; color: var(--brand-evergreen, #152B1F)\">{{ optionA }}</div><div style=\"padding: 32px 40px; border-radius: 999px; background: var(--brand-white, #FFFFFF); border: 3px solid var(--art-outline, #152B1F); text-align: center; font-size: 30px; font-weight: 700; color: var(--brand-evergreen, #152B1F)\">{{ optionB }}</div></div></sc-if>\n</div>\n<div style=\"margin-top: auto; text-align: center; font-size: 22px; color: var(--art-copy, #526057)\">{{ foot }}</div>\n</div>\n</div>"
+  },
+  "defaults": {
+    "Portada": {
+      "logo": "./assets/logo_1.svg",
+      "counter": "1/7",
+      "eyebrow": "Temporada de fiestas",
+      "headline": "¿Cómo cuidas tu movimiento estas fiestas?",
+      "sub": "Cinco hábitos simples para la temporada.",
+      "tema": "Hábitos de movimiento",
+      "swipe": "Desliza →",
+      "photo": "./assets/4d75ff46bfff1b9020a765711b2267fd.jpg",
+      "photoPos": "50% 40%",
+      "photoAlt": "Foto real de Restore Chiropractic",
+      "bg": "",
+      "hasBg": false,
+      "custom": "no",
+      "theme": "holiday-light",
+      "ornaments": false,
+      "seasonal": "./assets/season/light-snow-1350.svg",
+      "hasSeason": true
+    },
+    "Consejo": {
+      "logo": "./assets/logo_1.svg",
+      "counter": "2/7",
+      "headline": "Pausa al envolver",
+      "body": "Al envolver regalos o cocinar, cambia de postura con frecuencia y levántate un momento.",
+      "tema": "Hábitos de movimiento",
+      "swipe": "Desliza →",
+      "icon": "./assets/a2d1f94038a966280b36e7f27144bed3.svg",
+      "photo": "",
+      "hasPhoto": false,
+      "hasIcon": true,
+      "placeholder": "",
+      "hasPlaceholder": false,
+      "photoPos": "50% 50%",
+      "photoAlt": "Foto real de Restore Chiropractic",
+      "bg": "",
+      "hasBg": false,
+      "custom": "no",
+      "theme": "holiday-green",
+      "ornaments": false,
+      "seasonal": "./assets/season/green-snow-1350.svg",
+      "hasSeason": true
+    },
+    "Cierre": {
+      "logo": "./assets/logo_1.svg",
+      "counter": "7/7",
+      "headline": "Agenda tu cita",
+      "sub": "Atención en inglés y español.",
+      "hasButton": true,
+      "button": "Enlace en la biografía ↑",
+      "aviso": "Contenido educativo general. No reemplaza una evaluación profesional.",
+      "person": "Dr. Hector Mera, DC",
+      "role": "Doctor en Quiropráctica · Bilingüe",
+      "showTag": true,
+      "photo": "./assets/photos/hector.jpg",
+      "photoPos": "50% 30%",
+      "photoAlt": "Retrato del Dr. Hector Mera, DC",
+      "bg": "",
+      "hasBg": false,
+      "custom": "no",
+      "theme": "holiday-light",
+      "ornaments": false,
+      "seasonal": "./assets/season/light-snow-1350.svg",
+      "hasSeason": true
+    },
+    "Foto": {
+      "logo": "./assets/logo_1.svg",
+      "eyebrow": "Conoce al doctor",
+      "headline": "Conoce al Dr. Hector Mera",
+      "sub": "Doctor en Quiropráctica, bilingüe, con licencia en Carolina del Norte y del Sur.",
+      "detail": "",
+      "hasDetail": false,
+      "tema": "Restore Chiropractic · Charlotte, NC",
+      "cta": "Conoce más en el sitio →",
+      "photo": "./assets/photos/hector.jpg",
+      "photoPos": "50% 30%",
+      "photoAlt": "Retrato del Dr. Hector Mera, DC",
+      "bg": "",
+      "hasBg": false,
+      "custom": "no",
+      "theme": "holiday-green",
+      "ornaments": false,
+      "seasonal": "./assets/season/green-snow-1350.svg",
+      "hasSeason": true
+    },
+    "Frase": {
+      "logo": "./assets/logo_1.svg",
+      "star": "./assets/1d596fcfda59ed00a0bfd802f9c5c9eb.svg",
+      "quote": "Gracias por confiar\nen Restore este año.",
+      "closing": "Felices fiestas.",
+      "tema": "Restore Chiropractic · Charlotte, NC",
+      "bg": "",
+      "hasBg": false,
+      "custom": "no",
+      "theme": "holiday-light",
+      "ornaments": false,
+      "seasonal": "./assets/season/light-snow-1350.svg",
+      "hasSeason": true
+    },
+    "Story": {
+      "logo": "./assets/logo_1.svg",
+      "eyebrow": "Primera visita",
+      "question": "¿Qué quieres saber de tu primera visita?",
+      "answer": "Responde aquí ↓",
+      "optionA": "Volver a mi deporte",
+      "optionB": "Moverme con más comodidad",
+      "showBox": true,
+      "showPoll": false,
+      "foot": "Restore Chiropractic · Charlotte, NC",
+      "bg": "",
+      "hasBg": false,
+      "custom": "no",
+      "theme": "holiday-green",
+      "ornaments": false,
+      "seasonal": "./assets/season/green-snow-1920.svg",
+      "hasSeason": true
+    }
+  },
+  "pages": {
+    "es": [
+      {
+        "id": "01",
+        "name": "Hábitos de movimiento",
+        "date": "Mié 16 dic",
+        "caption": "Entre regalos, viajes y cenas, una pausa también cuenta. Guarda estos cinco hábitos para tenerlos a mano durante las fiestas.\n\nSi quieres conversar sobre cómo te estás moviendo, agenda en el enlace de la biografía. Atención en inglés y español en Charlotte, NC.\n\nContenido educativo general.",
+        "note": "",
+        "review": true,
+        "pieces": [
+          {
+            "id": "es-01-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": true,
+              "counter": "1/7",
+              "tema": "Hábitos de movimiento",
+              "swipe": "Desliza →",
+              "eyebrow": "Temporada de fiestas",
+              "photo": "./assets/4d75ff46bfff1b9020a765711b2267fd.jpg",
+              "photoPos": "50% 40%",
+              "photoAlt": "El Dr. Hector Mera en la sala de Restore Chiropractic",
+              "headline": "¿Cómo cuidas tu movimiento estas fiestas?",
+              "sub": "Cinco hábitos simples para la temporada."
+            }
+          },
+          {
+            "id": "es-01-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "Hábitos de movimiento",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/regalo.svg",
+              "headline": "Pausa al envolver",
+              "body": "Al envolver regalos o cocinar, cambia de postura con frecuencia y levántate un momento."
+            }
+          },
+          {
+            "id": "es-01-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "Hábitos de movimiento",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/bolsas.svg",
+              "headline": "Bolsas y maletas",
+              "body": "Reparte el peso entre las dos manos y llévalo cerca del cuerpo."
+            }
+          },
+          {
+            "id": "es-01-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "Hábitos de movimiento",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/carro.svg",
+              "headline": "Viajes en carro",
+              "body": "En trayectos largos, para, camina unos minutos y estira las piernas."
+            }
+          },
+          {
+            "id": "es-01-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "Hábitos de movimiento",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/actividad.svg",
+              "headline": "Paseo después de cenar",
+              "body": "Un paseo corto con la familia también cuenta como movimiento."
+            }
+          },
+          {
+            "id": "es-01-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "Hábitos de movimiento",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/corazon.svg",
+              "headline": "Escucha a tu cuerpo",
+              "body": "Si una molestia persiste, consulta con un profesional de salud."
+            }
+          },
+          {
+            "id": "es-01-7",
+            "type": "Cierre",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": true,
+              "counter": "7/7",
+              "button": "Enlace en la biografía ↑",
+              "aviso": "Contenido educativo general. No reemplaza una evaluación profesional.",
+              "role": "Doctor en Quiropráctica · Bilingüe",
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Retrato del Dr. Hector Mera, DC",
+              "headline": "Agenda tu cita",
+              "sub": "Atención en inglés y español."
+            }
+          }
+        ]
+      },
+      {
+        "id": "02",
+        "name": "Conoce al Dr. Hector Mera",
+        "date": "Vie 18 dic",
+        "caption": "Te presentamos al Dr. Hector Mera, DC, fundador de Restore Chiropractic en Charlotte. Tiene licencia en Carolina del Norte y Carolina del Sur, y atiende en inglés y español.\n\nConoce más sobre el Dr. Mera y Restore en el sitio.",
+        "note": "",
+        "review": false,
+        "pieces": [
+          {
+            "id": "es-02-1",
+            "type": "Foto",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Retrato del Dr. Hector Mera, DC",
+              "eyebrow": "Conoce al doctor",
+              "headline": "Conoce al Dr. Hector Mera",
+              "sub": "Doctor en Quiropráctica, bilingüe, con licencia en Carolina del Norte y del Sur.",
+              "tema": "Restore Chiropractic · Charlotte, NC",
+              "cta": "Más en el sitio →"
+            }
+          }
+        ]
+      },
+      {
+        "id": "03",
+        "name": "Preguntas sobre tu primera visita",
+        "date": "Lun 21 dic",
+        "caption": "¿Qué quieres saber de tu primera visita? Déjanos tu pregunta en el sticker.",
+        "note": "Añade el sticker nativo de preguntas en Instagram.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "es-03-1",
+            "type": "Story",
+            "props": {
+              "showBox": true,
+              "showPoll": false,
+              "theme": "holiday-light",
+              "ornaments": false,
+              "foot": "Restore Chiropractic · Charlotte, NC",
+              "eyebrow": "Primera visita",
+              "question": "¿Qué quieres saber de tu primera visita?",
+              "answer": "Responde aquí ↓"
+            }
+          }
+        ]
+      },
+      {
+        "id": "04",
+        "name": "Así empieza tu primera visita",
+        "date": "Mar 22 dic",
+        "caption": "¿Vienes por primera vez? Empezamos escuchando qué te trae a Restore y evaluamos cómo te mueves. El Dr. Mera te explica lo que encuentra y conversa contigo sobre las opciones antes de iniciar la atención.\n\nTrae una identificación y ropa cómoda. Puedes agendar desde el enlace de la biografía.",
+        "note": "",
+        "review": true,
+        "pieces": [
+          {
+            "id": "es-04-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "1/7",
+              "tema": "Así empieza tu primera visita",
+              "swipe": "Desliza →",
+              "eyebrow": "Primera visita",
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 46%",
+              "photoAlt": "Sala de Restore Chiropractic en Charlotte",
+              "headline": "¿Primera visita? Así empieza.",
+              "sub": "Conoce el enfoque de Restore y qué llevar."
+            }
+          },
+          {
+            "id": "es-04-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "Así empieza tu primera visita",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/hablar.svg",
+              "headline": "Entender",
+              "body": "Primero te escuchamos. Qué pasó, cómo te sientes y qué quieres volver a hacer."
+            }
+          },
+          {
+            "id": "es-04-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "Así empieza tu primera visita",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/evaluar.svg",
+              "headline": "Evaluar",
+              "body": "Revisamos cómo te mueves y el Dr. Mera te explica lo que encuentra."
+            }
+          },
+          {
+            "id": "es-04-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "Así empieza tu primera visita",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/plan.svg",
+              "headline": "Tratar",
+              "body": "Conversamos sobre las opciones de cuidado antes de empezar, según tu evaluación."
+            }
+          },
+          {
+            "id": "es-04-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "Así empieza tu primera visita",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/progreso.svg",
+              "headline": "Restaurar",
+              "body": "Trabajamos hacia tu meta de movimiento y adaptamos el plan a tu progreso."
+            }
+          },
+          {
+            "id": "es-04-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "Así empieza tu primera visita",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/identificacion.svg",
+              "headline": "Qué llevar",
+              "body": "Trae una identificación y ropa cómoda que te permita moverte con facilidad."
+            }
+          },
+          {
+            "id": "es-04-7",
+            "type": "Cierre",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "7/7",
+              "button": "Enlace en la biografía ↑",
+              "aviso": "Contenido educativo general. No reemplaza una evaluación profesional.",
+              "role": "Doctor en Quiropráctica · Bilingüe",
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Retrato del Dr. Hector Mera, DC",
+              "headline": "Agenda tu cita",
+              "sub": "Atención en inglés y español."
+            }
+          }
+        ]
+      },
+      {
+        "id": "05",
+        "name": "La clínica en fiestas",
+        "date": "Mié 23 dic",
+        "caption": "¿Buscas Restore Chiropractic en Charlotte? Estamos en 1914 J N Pease Pl, Suite 151, Charlotte, NC 28262. En el sitio encontrarás la página de contacto y el enlace para agendar.",
+        "note": "Horario de fiestas por confirmar. El arte muestra la dirección oficial.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "es-05-1",
+            "type": "Foto",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": true,
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 53%",
+              "photoAlt": "Sala de Restore Chiropractic en Charlotte",
+              "eyebrow": "La clínica",
+              "headline": "Restore en fiestas",
+              "sub": "1914 J N Pease Pl, Suite 151 · Charlotte, NC 28262",
+              "detail": "",
+              "tema": "Restore Chiropractic · Charlotte, NC",
+              "cta": "Ver ubicación →"
+            }
+          }
+        ]
+      },
+      {
+        "id": "06",
+        "name": "Felices fiestas",
+        "date": "Jue 24 dic",
+        "caption": "Gracias por confiar en Restore este año. Te deseamos felices fiestas de parte de todo nuestro equipo en Charlotte.",
+        "note": "",
+        "review": false,
+        "pieces": [
+          {
+            "id": "es-06-1",
+            "type": "Frase",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": true,
+              "quote": "Gracias por confiar\nen Restore este año.",
+              "closing": "Felices fiestas."
+            }
+          }
+        ]
+      },
+      {
+        "id": "07",
+        "name": "Después de un accidente de auto",
+        "date": "Sáb 26 dic",
+        "caption": "¿Tienes una visita en Restore después de un accidente de auto? Lleva tu identificación y, si los tienes, los registros del hospital y el reporte policial. Entrega los documentos en persona durante tu cita.\n\nPara agendar, usa el enlace de nuestra biografía.",
+        "note": "",
+        "review": true,
+        "pieces": [
+          {
+            "id": "es-07-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "1/7",
+              "tema": "Después de un accidente de auto",
+              "swipe": "Desliza →",
+              "eyebrow": "Visita después de un accidente",
+              "photo": "./assets/photos/auto.jpg",
+              "photoPos": "50% 39%",
+              "photoAlt": "Imagen de la página de atención por accidentes de Restore",
+              "headline": "¿Tuviste un accidente de auto?",
+              "sub": "Qué llevar y cómo prepararte para tu visita."
+            }
+          },
+          {
+            "id": "es-07-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "Después de un accidente de auto",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/registros.svg",
+              "headline": "Registros del hospital",
+              "body": "Si te atendieron en un hospital y tienes los registros, trae una copia."
+            }
+          },
+          {
+            "id": "es-07-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "Después de un accidente de auto",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/reporte.svg",
+              "headline": "Reporte policial",
+              "body": "Si tienes el reporte policial del accidente, llévalo a tu visita."
+            }
+          },
+          {
+            "id": "es-07-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "Después de un accidente de auto",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/identificacion.svg",
+              "headline": "Identificación",
+              "body": "Lleva tu identificación a tu primera visita."
+            }
+          },
+          {
+            "id": "es-07-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "Después de un accidente de auto",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/entregar.svg",
+              "headline": "Entrega en persona",
+              "body": "Entrega los documentos durante tu cita. Evita enviarlos por el formulario de contacto."
+            }
+          },
+          {
+            "id": "es-07-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "Después de un accidente de auto",
+              "swipe": "Desliza →",
+              "photo": "./assets/photos/auto.jpg",
+              "photoPos": "50% 50%",
+              "photoAlt": "Imagen de la página de atención por accidentes de Restore",
+              "icon": "./assets/Icons/conversar.svg",
+              "headline": "Cuéntanos qué pasó",
+              "body": "Puedes contarnos cómo ocurrió el accidente y cómo te has sentido desde entonces."
+            }
+          },
+          {
+            "id": "es-07-7",
+            "type": "Cierre",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "7/7",
+              "button": "Enlace en la biografía ↑",
+              "aviso": "Contenido educativo general. No reemplaza una evaluación profesional.",
+              "role": "Doctor en Quiropráctica · Bilingüe",
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Retrato del Dr. Hector Mera, DC",
+              "headline": "Agenda tu cita",
+              "sub": "Atención en inglés y español."
+            }
+          }
+        ]
+      },
+      {
+        "id": "08",
+        "name": "Tu meta de movimiento para 2027",
+        "date": "Lun 28 dic",
+        "caption": "¿Cuál es tu meta de movimiento para 2027? Vota en la encuesta.",
+        "note": "Añade la encuesta nativa al publicar la story.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "es-08-1",
+            "type": "Story",
+            "props": {
+              "showBox": false,
+              "showPoll": true,
+              "theme": "holiday-green",
+              "ornaments": false,
+              "foot": "Restore Chiropractic · Charlotte, NC",
+              "eyebrow": "Metas para 2027",
+              "question": "¿Cuál es tu meta de movimiento para 2027?",
+              "optionA": "Volver a mi deporte",
+              "optionB": "Moverme con más comodidad"
+            }
+          }
+        ]
+      },
+      {
+        "id": "09",
+        "name": "2026 en comunidad",
+        "date": "Mar 29 dic",
+        "caption": "La apertura de Restore, el Festival Colombiano, Around the Crown 10K, la feria de salud y Move for Hope forman parte de este recuento de 2026. Gracias a la comunidad de Charlotte por compartir estos momentos con nosotros.",
+        "note": "Faltan cinco fotos originales de eventos. Carga cada foto en su diapositiva y confirma el permiso de uso.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "es-09-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": true,
+              "counter": "1/7",
+              "tema": "2026 en comunidad",
+              "swipe": "Desliza →",
+              "eyebrow": "Restore en Charlotte",
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 46%",
+              "photoAlt": "Sala de Restore Chiropractic en Charlotte",
+              "headline": "2026 en comunidad",
+              "sub": "Cinco momentos para recordar en Charlotte."
+            }
+          },
+          {
+            "id": "es-09-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "2026 en comunidad",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/plan.svg",
+              "placeholder": "FOTO PENDIENTE",
+              "headline": "Apertura de Restore",
+              "body": "El comienzo de Restore Chiropractic en Charlotte."
+            }
+          },
+          {
+            "id": "es-09-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "2026 en comunidad",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/corazon.svg",
+              "placeholder": "FOTO PENDIENTE",
+              "headline": "Festival Colombiano",
+              "body": "Un encuentro con la comunidad colombiana en Charlotte."
+            }
+          },
+          {
+            "id": "es-09-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "2026 en comunidad",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/actividad.svg",
+              "placeholder": "FOTO PENDIENTE",
+              "headline": "Around the Crown 10K",
+              "body": "Un día para compartir con la comunidad de corredores."
+            }
+          },
+          {
+            "id": "es-09-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "2026 en comunidad",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/conversar.svg",
+              "placeholder": "FOTO PENDIENTE",
+              "headline": "Feria de salud",
+              "body": "Un espacio para conversar sobre salud con nuestra comunidad."
+            }
+          },
+          {
+            "id": "es-09-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "2026 en comunidad",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/meta.svg",
+              "placeholder": "FOTO PENDIENTE",
+              "headline": "Move for Hope",
+              "body": "Otro momento para compartir el movimiento en comunidad."
+            }
+          },
+          {
+            "id": "es-09-7",
+            "type": "Cierre",
+            "props": {
+              "showTag": false,
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "7/7",
+              "button": "",
+              "aviso": "Restore Chiropractic · Charlotte, NC",
+              "role": "Doctor en Quiropráctica · Bilingüe",
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 52%",
+              "photoAlt": "Sala de Restore Chiropractic en Charlotte",
+              "headline": "Gracias, Charlotte",
+              "sub": "Nos vemos en 2027."
+            }
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "name": "Empieza 2027 con un plan",
+        "date": "Mié 30 dic",
+        "caption": "¿Qué te gustaría volver a hacer en 2027? Desliza y anota tus respuestas a estas cinco preguntas. Puedes llevarlas a tu primera visita para conversar sobre tus metas.\n\nPara agendar en Restore, usa el enlace en nuestra biografía.",
+        "note": "",
+        "review": true,
+        "pieces": [
+          {
+            "id": "es-10-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "1/7",
+              "tema": "Empieza 2027 con un plan",
+              "swipe": "Desliza →",
+              "eyebrow": "Metas para 2027",
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 47%",
+              "photoAlt": "Sala de Restore Chiropractic en Charlotte",
+              "headline": "¿Con qué plan empiezas 2027?",
+              "sub": "Cinco preguntas para pensarlo."
+            }
+          },
+          {
+            "id": "es-10-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "Empieza 2027 con un plan",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/actividad.svg",
+              "headline": "¿Qué movimiento extrañas?",
+              "body": "Piensa en una actividad que quieres hacer con más comodidad."
+            }
+          },
+          {
+            "id": "es-10-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "Empieza 2027 con un plan",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/calendario.svg",
+              "headline": "¿Cuándo aparece?",
+              "body": "Anota el momento del día o la actividad en que notas la molestia."
+            }
+          },
+          {
+            "id": "es-10-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "Empieza 2027 con un plan",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/reloj.svg",
+              "headline": "¿Desde cuándo?",
+              "body": "Anota cuándo empezaste a sentir esa molestia."
+            }
+          },
+          {
+            "id": "es-10-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "Empieza 2027 con un plan",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/lista.svg",
+              "headline": "¿Qué has probado?",
+              "body": "Haz una lista de lo que ya intentaste para conversarlo en tu visita."
+            }
+          },
+          {
+            "id": "es-10-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "Empieza 2027 con un plan",
+              "swipe": "Desliza →",
+              "icon": "./assets/Icons/meta.svg",
+              "headline": "¿Qué quieres lograr?",
+              "body": "Define una meta concreta para llevar a tu primera visita."
+            }
+          },
+          {
+            "id": "es-10-7",
+            "type": "Cierre",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "7/7",
+              "button": "Enlace en la biografía ↑",
+              "aviso": "Contenido educativo general. No reemplaza una evaluación profesional.",
+              "role": "Doctor en Quiropráctica · Bilingüe",
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Retrato del Dr. Hector Mera, DC",
+              "headline": "Agenda tu visita de 2027",
+              "sub": "Atención en inglés y español."
+            }
+          }
+        ]
+      },
+      {
+        "id": "extra",
+        "name": "Mantra Restore",
+        "date": "Extra opcional",
+        "caption": "Restauramos tu movimiento. Restauramos tu función. Restauramos tu confianza. Restauramos tu capacidad de hacer lo que amas.",
+        "note": "Mantra combinado como extra, según el texto del sitio.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "es-extra-1",
+            "type": "Frase",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "quote": "Restauramos tu movimiento.\nTu función.\nTu confianza.",
+              "closing": "Vuelve a hacer lo que amas."
+            }
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "01",
+        "name": "Holiday movement habits",
+        "date": "Wed, Dec 16",
+        "caption": "Between gifts, road trips, and holiday dinners, a quick break counts. Save these five habits for the holiday season.\n\nWant to talk about how you’re moving? Book through the link in our bio. Care is available in English and Spanish in Charlotte, NC.\n\nGeneral educational content.",
+        "note": "",
+        "review": true,
+        "pieces": [
+          {
+            "id": "en-01-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": true,
+              "counter": "1/7",
+              "tema": "Holiday movement habits",
+              "swipe": "Swipe →",
+              "eyebrow": "Holiday season",
+              "photo": "./assets/4d75ff46bfff1b9020a765711b2267fd.jpg",
+              "photoPos": "50% 40%",
+              "photoAlt": "Dr. Hector Mera in the Restore Chiropractic treatment room",
+              "headline": "How do you stay moving over the holidays?",
+              "sub": "Five simple habits for the season."
+            }
+          },
+          {
+            "id": "en-01-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "Holiday movement habits",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/regalo.svg",
+              "headline": "Take wrapping breaks",
+              "body": "When wrapping gifts or cooking, change positions often and take a moment to stand up."
+            }
+          },
+          {
+            "id": "en-01-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "Holiday movement habits",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/bolsas.svg",
+              "headline": "Bags and suitcases",
+              "body": "Split the load between both hands and keep it close to your body."
+            }
+          },
+          {
+            "id": "en-01-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "Holiday movement habits",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/carro.svg",
+              "headline": "Road trips",
+              "body": "On long drives, stop somewhere safe, walk for a few minutes, and stretch your legs."
+            }
+          },
+          {
+            "id": "en-01-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "Holiday movement habits",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/actividad.svg",
+              "headline": "A walk after dinner",
+              "body": "A short walk with the family counts as movement, too."
+            }
+          },
+          {
+            "id": "en-01-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "Holiday movement habits",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/corazon.svg",
+              "headline": "Listen to your body",
+              "body": "If discomfort persists, check in with a healthcare professional."
+            }
+          },
+          {
+            "id": "en-01-7",
+            "type": "Cierre",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": true,
+              "counter": "7/7",
+              "button": "Link in bio ↑",
+              "aviso": "General educational content. It does not replace a professional evaluation.",
+              "role": "Doctor of Chiropractic · Bilingual",
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Portrait of Dr. Hector Mera, DC",
+              "headline": "Book your visit",
+              "sub": "Care in English and Spanish."
+            }
+          }
+        ]
+      },
+      {
+        "id": "02",
+        "name": "Meet Dr. Hector Mera",
+        "date": "Fri, Dec 18",
+        "caption": "Meet Dr. Hector Mera, DC, founder of Restore Chiropractic in Charlotte. He is licensed in North and South Carolina and provides care in English and Spanish.\n\nLearn more about Dr. Mera and Restore on our website.",
+        "note": "",
+        "review": false,
+        "pieces": [
+          {
+            "id": "en-02-1",
+            "type": "Foto",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Portrait of Dr. Hector Mera, DC",
+              "eyebrow": "Meet the doctor",
+              "headline": "Meet Dr. Hector Mera",
+              "sub": "Bilingual Doctor of Chiropractic, licensed in North and South Carolina.",
+              "tema": "Restore Chiropractic · Charlotte, NC",
+              "cta": "More on our site →"
+            }
+          }
+        ]
+      },
+      {
+        "id": "03",
+        "name": "First-visit questions",
+        "date": "Mon, Dec 21",
+        "caption": "What do you want to know about your first visit? Leave us a question using the sticker.",
+        "note": "Add Instagram’s native question sticker.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "en-03-1",
+            "type": "Story",
+            "props": {
+              "showBox": true,
+              "showPoll": false,
+              "theme": "holiday-light",
+              "ornaments": false,
+              "foot": "Restore Chiropractic · Charlotte, NC",
+              "eyebrow": "First visit",
+              "question": "What do you want to know about your first visit?",
+              "answer": "Answer here ↓"
+            }
+          }
+        ]
+      },
+      {
+        "id": "04",
+        "name": "What to expect at your first visit",
+        "date": "Tue, Dec 22",
+        "caption": "Coming in for the first time? We start by listening to what brought you in and evaluating how you move. Dr. Mera explains his findings and discusses your options before care begins.\n\nBring ID and comfortable clothing. Book through the link in our bio.",
+        "note": "",
+        "review": true,
+        "pieces": [
+          {
+            "id": "en-04-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "1/7",
+              "tema": "What to expect at your first visit",
+              "swipe": "Swipe →",
+              "eyebrow": "First visit",
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 46%",
+              "photoAlt": "Restore Chiropractic treatment room in Charlotte",
+              "headline": "First visit? Start here.",
+              "sub": "Get to know Restore’s approach and what to bring."
+            }
+          },
+          {
+            "id": "en-04-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "What to expect at your first visit",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/hablar.svg",
+              "headline": "Understand",
+              "body": "We listen first. What happened, how you feel, and what you want to get back to."
+            }
+          },
+          {
+            "id": "en-04-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "What to expect at your first visit",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/evaluar.svg",
+              "headline": "Evaluate",
+              "body": "We assess how you move, and Dr. Mera explains what he finds."
+            }
+          },
+          {
+            "id": "en-04-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "What to expect at your first visit",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/plan.svg",
+              "headline": "Treat",
+              "body": "We discuss your care options before getting started, based on your evaluation."
+            }
+          },
+          {
+            "id": "en-04-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "What to expect at your first visit",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/progreso.svg",
+              "headline": "Restore",
+              "body": "We work toward your movement goal and adapt the plan as you progress."
+            }
+          },
+          {
+            "id": "en-04-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "What to expect at your first visit",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/identificacion.svg",
+              "headline": "What to bring",
+              "body": "Bring ID and comfortable clothes that let you move easily."
+            }
+          },
+          {
+            "id": "en-04-7",
+            "type": "Cierre",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "7/7",
+              "button": "Link in bio ↑",
+              "aviso": "General educational content. It does not replace a professional evaluation.",
+              "role": "Doctor of Chiropractic · Bilingual",
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Portrait of Dr. Hector Mera, DC",
+              "headline": "Book your visit",
+              "sub": "Care in English and Spanish."
+            }
+          }
+        ]
+      },
+      {
+        "id": "05",
+        "name": "The clinic during the holidays",
+        "date": "Wed, Dec 23",
+        "caption": "Looking for Restore Chiropractic in Charlotte? Find us at 1914 J N Pease Pl, Suite 151, Charlotte, NC 28262. Visit our website for the contact page and booking link.",
+        "note": "Holiday hours are pending. The artwork shows the official address.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "en-05-1",
+            "type": "Foto",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": true,
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 53%",
+              "photoAlt": "Restore Chiropractic treatment room in Charlotte",
+              "eyebrow": "Our clinic",
+              "headline": "Restore this holiday season",
+              "sub": "1914 J N Pease Pl, Suite 151 · Charlotte, NC 28262",
+              "detail": "",
+              "tema": "Restore Chiropractic · Charlotte, NC",
+              "cta": "See our location →"
+            }
+          }
+        ]
+      },
+      {
+        "id": "06",
+        "name": "Happy holidays",
+        "date": "Thu, Dec 24",
+        "caption": "Thank you for trusting Restore this year. Happy holidays from our team in Charlotte.",
+        "note": "",
+        "review": false,
+        "pieces": [
+          {
+            "id": "en-06-1",
+            "type": "Frase",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": true,
+              "quote": "Thank you for trusting\nRestore this year.",
+              "closing": "Happy holidays."
+            }
+          }
+        ]
+      },
+      {
+        "id": "07",
+        "name": "After a car accident",
+        "date": "Sat, Dec 26",
+        "caption": "Visiting Restore after a car accident? Bring your ID, plus any hospital records and the police report if you have them. Bring the documents with you to your appointment.\n\nBook through the link in our bio.",
+        "note": "",
+        "review": true,
+        "pieces": [
+          {
+            "id": "en-07-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "1/7",
+              "tema": "After a car accident",
+              "swipe": "Swipe →",
+              "eyebrow": "Visit after an accident",
+              "photo": "./assets/photos/auto.jpg",
+              "photoPos": "50% 39%",
+              "photoAlt": "Image from Restore’s auto accident care page",
+              "headline": "Were you in a car accident?",
+              "sub": "What to bring and how to prepare for your visit."
+            }
+          },
+          {
+            "id": "en-07-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "After a car accident",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/registros.svg",
+              "headline": "Hospital records",
+              "body": "If you received hospital care and have the records, bring a copy."
+            }
+          },
+          {
+            "id": "en-07-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "After a car accident",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/reporte.svg",
+              "headline": "Police report",
+              "body": "Bring the police report to your visit if you have it."
+            }
+          },
+          {
+            "id": "en-07-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "After a car accident",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/identificacion.svg",
+              "headline": "Identification",
+              "body": "Bring your ID to your first visit."
+            }
+          },
+          {
+            "id": "en-07-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "After a car accident",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/entregar.svg",
+              "headline": "Bring them in person",
+              "body": "Bring your documents to the appointment. Keep them out of the contact form."
+            }
+          },
+          {
+            "id": "en-07-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "After a car accident",
+              "swipe": "Swipe →",
+              "photo": "./assets/photos/auto.jpg",
+              "photoPos": "50% 50%",
+              "photoAlt": "Image from Restore’s auto accident care page",
+              "icon": "./assets/Icons/conversar.svg",
+              "headline": "Tell us what happened",
+              "body": "You can tell us what happened and how you’ve felt since the accident."
+            }
+          },
+          {
+            "id": "en-07-7",
+            "type": "Cierre",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "7/7",
+              "button": "Link in bio ↑",
+              "aviso": "General educational content. It does not replace a professional evaluation.",
+              "role": "Doctor of Chiropractic · Bilingual",
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Portrait of Dr. Hector Mera, DC",
+              "headline": "Book your visit",
+              "sub": "Care in English and Spanish."
+            }
+          }
+        ]
+      },
+      {
+        "id": "08",
+        "name": "Your movement goal for 2027",
+        "date": "Mon, Dec 28",
+        "caption": "What is your movement goal for 2027? Vote in the poll.",
+        "note": "Add the native poll when publishing the story.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "en-08-1",
+            "type": "Story",
+            "props": {
+              "showBox": false,
+              "showPoll": true,
+              "theme": "holiday-green",
+              "ornaments": false,
+              "foot": "Restore Chiropractic · Charlotte, NC",
+              "eyebrow": "Goals for 2027",
+              "question": "What is your movement goal for 2027?",
+              "optionA": "Get back to my sport",
+              "optionB": "Move more comfortably"
+            }
+          }
+        ]
+      },
+      {
+        "id": "09",
+        "name": "2026 with our community",
+        "date": "Tue, Dec 29",
+        "caption": "Our opening, the Colombian Festival, Around the Crown 10K, the health fair, and Move for Hope are part of our 2026 recap. Thank you to the Charlotte community for sharing these moments with us.",
+        "note": "Five original event photos are pending. Add a photo to each slide and confirm permission to use it.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "en-09-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": true,
+              "counter": "1/7",
+              "tema": "2026 with our community",
+              "swipe": "Swipe →",
+              "eyebrow": "Restore in Charlotte",
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 46%",
+              "photoAlt": "Restore Chiropractic treatment room in Charlotte",
+              "headline": "2026 with our community",
+              "sub": "Five moments to remember in Charlotte."
+            }
+          },
+          {
+            "id": "en-09-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "2026 with our community",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/plan.svg",
+              "placeholder": "PHOTO PENDING",
+              "headline": "Opening Restore",
+              "body": "The start of Restore Chiropractic in Charlotte."
+            }
+          },
+          {
+            "id": "en-09-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "2026 with our community",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/corazon.svg",
+              "placeholder": "PHOTO PENDING",
+              "headline": "Colombian Festival",
+              "body": "A chance to connect with Charlotte’s Colombian community."
+            }
+          },
+          {
+            "id": "en-09-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "2026 with our community",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/actividad.svg",
+              "placeholder": "PHOTO PENDING",
+              "headline": "Around the Crown 10K",
+              "body": "A day to connect with the local running community."
+            }
+          },
+          {
+            "id": "en-09-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "2026 with our community",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/conversar.svg",
+              "placeholder": "PHOTO PENDING",
+              "headline": "Health fair",
+              "body": "A place for conversations about health with our community."
+            }
+          },
+          {
+            "id": "en-09-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "2026 with our community",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/meta.svg",
+              "placeholder": "PHOTO PENDING",
+              "headline": "Move for Hope",
+              "body": "Another moment to move together as a community."
+            }
+          },
+          {
+            "id": "en-09-7",
+            "type": "Cierre",
+            "props": {
+              "showTag": false,
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "7/7",
+              "button": "",
+              "aviso": "Restore Chiropractic · Charlotte, NC",
+              "role": "Doctor of Chiropractic · Bilingual",
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 52%",
+              "photoAlt": "Restore Chiropractic treatment room in Charlotte",
+              "headline": "Thank you, Charlotte",
+              "sub": "See you in 2027."
+            }
+          }
+        ]
+      },
+      {
+        "id": "10",
+        "name": "Start 2027 with a plan",
+        "date": "Wed, Dec 30",
+        "caption": "What would you like to get back to in 2027? Swipe through these five questions and write down your answers. Bring them to your first visit to talk through your goals.\n\nBook a visit at Restore through the link in our bio.",
+        "note": "",
+        "review": true,
+        "pieces": [
+          {
+            "id": "en-10-1",
+            "type": "Portada",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "1/7",
+              "tema": "Start 2027 with a plan",
+              "swipe": "Swipe →",
+              "eyebrow": "Goals for 2027",
+              "photo": "./assets/photos/oficina.jpg",
+              "photoPos": "50% 47%",
+              "photoAlt": "Restore Chiropractic treatment room in Charlotte",
+              "headline": "What’s your plan for 2027?",
+              "sub": "Five questions to reflect on."
+            }
+          },
+          {
+            "id": "en-10-2",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "2/7",
+              "tema": "Start 2027 with a plan",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/actividad.svg",
+              "headline": "What movement do you miss?",
+              "body": "Think about an activity you’d like to do more comfortably."
+            }
+          },
+          {
+            "id": "en-10-3",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "3/7",
+              "tema": "Start 2027 with a plan",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/calendario.svg",
+              "headline": "When does it show up?",
+              "body": "Note which activity or time of day brings on discomfort."
+            }
+          },
+          {
+            "id": "en-10-4",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "4/7",
+              "tema": "Start 2027 with a plan",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/reloj.svg",
+              "headline": "How long has it been?",
+              "body": "Write down when you first noticed the discomfort."
+            }
+          },
+          {
+            "id": "en-10-5",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "5/7",
+              "tema": "Start 2027 with a plan",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/lista.svg",
+              "headline": "What have you tried?",
+              "body": "List what you’ve already tried so you can discuss it at your visit."
+            }
+          },
+          {
+            "id": "en-10-6",
+            "type": "Consejo",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "counter": "6/7",
+              "tema": "Start 2027 with a plan",
+              "swipe": "Swipe →",
+              "icon": "./assets/Icons/meta.svg",
+              "headline": "What do you want to achieve?",
+              "body": "Choose one specific goal to bring to your first visit."
+            }
+          },
+          {
+            "id": "en-10-7",
+            "type": "Cierre",
+            "props": {
+              "theme": "holiday-green",
+              "ornaments": false,
+              "counter": "7/7",
+              "button": "Link in bio ↑",
+              "aviso": "General educational content. It does not replace a professional evaluation.",
+              "role": "Doctor of Chiropractic · Bilingual",
+              "photo": "./assets/photos/hector.jpg",
+              "photoPos": "50% 14%",
+              "photoAlt": "Portrait of Dr. Hector Mera, DC",
+              "headline": "Book your 2027 visit",
+              "sub": "Care in English and Spanish."
+            }
+          }
+        ]
+      },
+      {
+        "id": "extra",
+        "name": "The Restore mantra",
+        "date": "Optional extra",
+        "caption": "Restore Movement. Restore Function. Restore Confidence. Restore the Ability to Do What You Love.",
+        "note": "Combined mantra as an optional extra, based on the website wording.",
+        "review": false,
+        "pieces": [
+          {
+            "id": "en-extra-1",
+            "type": "Frase",
+            "props": {
+              "theme": "holiday-light",
+              "ornaments": false,
+              "quote": "Restore movement.\nRestore function.\nRestore confidence.",
+              "closing": "Get back to doing what you love."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "names": {
+    "Portada": "Portada",
+    "Consejo": "Consejo",
+    "Cierre": "Cierre",
+    "Foto": "Post con foto",
+    "Frase": "Frase",
+    "Story": "Story"
+  },
+  "themes": [
+    "holiday-light",
+    "holiday-green",
+    "brand-light",
+    "brand-green"
+  ],
+  "backdrops": {
+    "light-snow-1350": "./assets/season/light-snow-1350.svg",
+    "light-ornaments-1350": "./assets/season/light-ornaments-1350.svg",
+    "green-snow-1350": "./assets/season/green-snow-1350.svg",
+    "green-ornaments-1350": "./assets/season/green-ornaments-1350.svg",
+    "light-snow-1920": "./assets/season/light-snow-1920.svg",
+    "light-ornaments-1920": "./assets/season/light-ornaments-1920.svg",
+    "green-snow-1920": "./assets/season/green-snow-1920.svg",
+    "green-ornaments-1920": "./assets/season/green-ornaments-1920.svg"
+  },
+  "seasonPicks": [
+    "01",
+    "05",
+    "06",
+    "09",
+    "10"
+  ],
+  "colors": [
+    [
+      "brand-evergreen",
+      "#152B1F"
+    ],
+    [
+      "brand-gold",
+      "#B08340"
+    ],
+    [
+      "brand-white",
+      "#FFFFFF"
+    ],
+    [
+      "surface-canvas",
+      "#FAF9F6"
+    ],
+    [
+      "surface-card",
+      "#FFFFFF"
+    ],
+    [
+      "surface-tint",
+      "#EDF1EE"
+    ],
+    [
+      "text-secondary",
+      "#526057"
+    ],
+    [
+      "border-subtle",
+      "#DDE2DE"
+    ]
+  ],
+  "assets": {
+    "./assets/4d75ff46bfff1b9020a765711b2267fd.jpg": {
+      "path": "assets/4d75ff46bfff1b9020a765711b2267fd.jpg",
+      "mime": "image/jpeg"
+    },
+    "./assets/photos/hector.jpg": {
+      "path": "assets/photos/hector.jpg",
+      "mime": "image/jpeg"
+    },
+    "./assets/photos/oficina.jpg": {
+      "path": "assets/photos/oficina.jpg",
+      "mime": "image/jpeg"
+    },
+    "./assets/photos/auto.jpg": {
+      "path": "assets/photos/auto.jpg",
+      "mime": "image/jpeg"
+    },
+    "./assets/season/light-snow-1350.svg": {
+      "path": "assets/season/light-snow-1350.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/season/light-ornaments-1350.svg": {
+      "path": "assets/season/light-ornaments-1350.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/season/green-snow-1350.svg": {
+      "path": "assets/season/green-snow-1350.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/season/green-ornaments-1350.svg": {
+      "path": "assets/season/green-ornaments-1350.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/season/light-snow-1920.svg": {
+      "path": "assets/season/light-snow-1920.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/season/light-ornaments-1920.svg": {
+      "path": "assets/season/light-ornaments-1920.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/season/green-snow-1920.svg": {
+      "path": "assets/season/green-snow-1920.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/season/green-ornaments-1920.svg": {
+      "path": "assets/season/green-ornaments-1920.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/logo_1.svg": {
+      "path": "assets/logo_1.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/a2d1f94038a966280b36e7f27144bed3.svg": {
+      "path": "assets/a2d1f94038a966280b36e7f27144bed3.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/1d596fcfda59ed00a0bfd802f9c5c9eb.svg": {
+      "path": "assets/1d596fcfda59ed00a0bfd802f9c5c9eb.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/regalo.svg": {
+      "path": "assets/Icons/regalo.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/bolsas.svg": {
+      "path": "assets/Icons/bolsas.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/carro.svg": {
+      "path": "assets/Icons/carro.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/actividad.svg": {
+      "path": "assets/Icons/actividad.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/corazon.svg": {
+      "path": "assets/Icons/corazon.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/hablar.svg": {
+      "path": "assets/Icons/hablar.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/evaluar.svg": {
+      "path": "assets/Icons/evaluar.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/plan.svg": {
+      "path": "assets/Icons/plan.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/progreso.svg": {
+      "path": "assets/Icons/progreso.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/identificacion.svg": {
+      "path": "assets/Icons/identificacion.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/registros.svg": {
+      "path": "assets/Icons/registros.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/reporte.svg": {
+      "path": "assets/Icons/reporte.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/entregar.svg": {
+      "path": "assets/Icons/entregar.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/conversar.svg": {
+      "path": "assets/Icons/conversar.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/meta.svg": {
+      "path": "assets/Icons/meta.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/calendario.svg": {
+      "path": "assets/Icons/calendario.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/reloj.svg": {
+      "path": "assets/Icons/reloj.svg",
+      "mime": "image/svg+xml"
+    },
+    "./assets/Icons/lista.svg": {
+      "path": "assets/Icons/lista.svg",
+      "mime": "image/svg+xml"
+    }
+  }
+}

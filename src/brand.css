@@ -1,0 +1,157 @@
+/* Restore Chiropractic — generated from tokens.json */
+:root, [data-theme="light"] {
+  --brand-evergreen: #152b1f; /* Primary brand color: headlines, logo, photo frame borders, primary button fill. */
+  --brand-gold: #b08340; /* Accent only: counters n/7, eyebrows, the spine dots, thin rules. Text in gold only at 24px+ (3:1 on surface-canvas). */
+  --brand-white: #ffffff; /* Text on brand-evergreen (button labels). */
+  --surface-canvas: #faf9f6; /* Dominant background of every page and post. White-dominant is a brand rule. */
+  --surface-card: #ffffff; /* Cards over the canvas: name tags, answer boxes, poll options. */
+  --surface-tint: #edf1ee; /* Icon panels and photo placeholders. */
+  --text-primary: var(--brand-evergreen); /* Headlines and primary text on surface-canvas or surface-card. */
+  --text-secondary: #526057; /* Body copy, footers and captions on surface-canvas. */
+  --border-subtle: #dde2de; /* Footer rules, card outlines, dividers. */
+}
+:root {
+  --space-1: 8px; /* Tight gaps inside tags. */
+  --space-2: 20px; /* Gap between eyebrow, headline and lead. */
+  --space-3: 24px; /* Gap between headline and body on tip slides. */
+  --space-4: 40px; /* Gap between blocks; the Christmas frame inset; card padding. */
+  --space-5: 80px; /* Outer margin of a 1080px post (frame inset plus card padding). */
+  --radius-tag: 20px; /* Name tags over photos. */
+  --radius-card: 32px; /* The inset content card of every post. */
+  --radius-frame: 36px; /* Photo frames and icon panels. */
+  --radius-pill: 999px; /* Buttons and poll options. */
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --text-display-cierre: 700 104px/0.98 var(--font-sans);
+  --text-display-slide: 700 96px/0.98 var(--font-sans);
+  --text-display-frase: 700 100px/1.04 var(--font-sans);
+  --text-display-portada: 700 80px/0.98 var(--font-sans);
+  --text-body-lead: 400 40px/1.35 var(--font-sans);
+  --text-body-text: 400 38px/1.4 var(--font-sans);
+  --text-label-button: 600 34px/1.2 var(--font-sans);
+  --text-label-counter: 700 30px/1.2 var(--font-sans);
+  --text-label-tag: 700 30px/1.2 var(--font-sans);
+  --text-label-footer: 400 26px/1.3 var(--font-sans);
+  --text-label-eyebrow: 700 24px/1.2 var(--font-sans);
+  --text-label-caption: 400 22px/1.4 var(--font-sans);
+}
+.display-cierre {
+  font-family: var(--font-sans);
+  font-size: 104px;
+  line-height: 0.98;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.display-slide {
+  font-family: var(--font-sans);
+  font-size: 96px;
+  line-height: 0.98;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.display-frase {
+  font-family: var(--font-sans);
+  font-size: 100px;
+  line-height: 1.04;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+.display-portada {
+  font-family: var(--font-sans);
+  font-size: 80px;
+  line-height: 0.98;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+}
+.body-lead {
+  font-family: var(--font-sans);
+  font-size: 40px;
+  line-height: 1.35;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-text {
+  font-family: var(--font-sans);
+  font-size: 38px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label-button {
+  font-family: var(--font-sans);
+  font-size: 34px;
+  line-height: 1.2;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.label-counter {
+  font-family: var(--font-sans);
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+.label-tag {
+  font-family: var(--font-sans);
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.label-footer {
+  font-family: var(--font-sans);
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 24px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+}
+.label-caption {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.restore-art {
+  --art-surface: var(--surface-canvas, #FAF9F6);
+  --art-title: var(--brand-evergreen, #152B1F);
+  --art-copy: var(--text-secondary, #526057);
+  --art-accent: #84612C;
+  --art-rule: var(--border-subtle, #DDE2DE);
+  --art-outline: var(--brand-evergreen, #152B1F);
+  --art-pill: var(--brand-evergreen, #152B1F);
+  --art-pill-text: #FFFFFF;
+  --art-custom-overlay: rgba(250,249,246,0.93);
+}
+.restore-art[data-theme$="-green"] {
+  --art-surface: #152B1F;
+  --art-title: #FAF9F6;
+  --art-copy: #D9E6DC;
+  --art-accent: #F0D299;
+  --art-rule: rgba(218,229,217,0.38);
+  --art-outline: #BCA474;
+  --art-pill: #F0D299;
+  --art-pill-text: #152B1F;
+  --art-custom-overlay: rgba(21,43,31,0.91);
+}
+.restore-art[data-theme$="-green"] .art-logo {
+  background: #FAF9F6;
+  border-radius: 9px;
+  box-shadow: 0 0 0 7px #FAF9F6;
+}
+.restore-art[data-theme^="holiday-"] .art-panel {
+  background: rgba(250,249,246,.13);
+}
+.restore-art[data-theme="holiday-green"] .art-panel {
+  background: rgba(21,43,31,.12);
+}
+.restore-art[data-custom="yes"] .art-panel {
+  background: var(--art-custom-overlay);
+}
